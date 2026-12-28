@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Welcome</title>
+  <link rel="stylesheet" href="Styles.css">
+</head>
+<body>
+  <time class="clock" id="clock" aria-label="Calgary time"></time>
+  <button class="signature" id="signature" type="button" aria-controls="easter-egg" aria-expanded="false">Juno_0</button>
+  <h1>/Landing page</h1>
+  <p class="subtitle">Landing page for jellyfin and other web projects.</p>
+  <p class="system-status" id="system-status" aria-live="polite"></p>
+  <p class="easter-egg" id="easter-egg" role="status" hidden>You found the easter egg, what else could there be?</p>
+  <a class="click-box" href="http://104.157.9.81:8096/web/#/login?serverid=92bde790585140f2870071cef6b73964&url=%2Fhome" aria-label="Open Jellyfin">Jellyfin</a> 
+  <section class="updates" aria-labelledby="updates-title">
+    <h2 id="updates-title">New updates &amp; additions</h2>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th scope="col">Date</th>
+            <th scope="col">Update / Addition</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="empty-state" colspan="2">Added: Cyberpunk: Edgerunners Season Two.</td>
+          </tr>
+          <tr>
+            <td class="empty-state" colspan="2">No further updates yet</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+  <script src="app.js" defer></script>
+</body>
+</html>
